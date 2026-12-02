@@ -5,7 +5,7 @@
   "endpoints": [
     {
       "label": "sjtug",
-      "public": false,
+      "public": true,
       "resolve": "mirrors.sjtug.sjtu.edu.cn",
       "filter": [
         "V4",
@@ -14,6 +14,9 @@
         "NOSSL"
       ],
       "range": [
+        "COUNTRY:CN",
+        "REGION:SH",
+        "ISP:CERNET",
         "202.120.0.0/18",
         "59.78.0.0/18",
         "111.186.0.0/18",
