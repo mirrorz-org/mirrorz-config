@@ -2,6 +2,17 @@
   "abbrs": [
     "SJTUG - Siyuan"
   ],
+  "blacklist": [
+    "fedora-iot",
+    "github-release",
+    "guix",
+    "guix-bordeaux",
+    "nix-channels",
+    "omniflake",
+    "opam-cache",
+    "pypi",
+    "pypi-packages"
+  ],
   "endpoints": [
     {
       "label": "sjtug",
