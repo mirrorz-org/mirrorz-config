@@ -13,14 +13,7 @@
         "SSL",
         "NOSSL"
       ],
-      "private_range": [
-        [
-          "REGION:ZJ",
-          "ISP:CERNET"
-        ]
-      ],
       "range": [
-        "COUNTRY:CN",
         "REGION:ZJ",
         "ISP:CERNET",
         "210.32.0.0/20",
