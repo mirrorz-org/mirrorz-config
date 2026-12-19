@@ -27,6 +27,9 @@ Then create a `config.json` file in that directory like the following example:
 }
 ```
 
+> [!IMPORTANT]
+> For mirrors that set `public` to true, it's strongly suggested that it shall have at least 1Gbps bandwidth.
+
 The values in `abbrs` must exactly match the `mirror` tag written by
 mirrorz-monitor. Multiple abbreviations may share one endpoint configuration.
 
