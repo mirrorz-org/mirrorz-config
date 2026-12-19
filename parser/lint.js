@@ -2,7 +2,7 @@ const cname = require("./utils").cname;
 
 // quirks for some site
 function quirks(mirrorz) {
-  if (mirrorz.site.abbr.includes("SJTUG")) {
+  if (mirrorz.site.abbr.includes("SJTUG") || mirrorz.site.abbr === "SJTU FTP") {
     for (let mirror of mirrorz.mirrors) {
       if (mirror.url === "/pypi/web/simple") {
         mirror.url = "/pypi";
