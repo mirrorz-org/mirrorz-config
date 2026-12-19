@@ -102,6 +102,7 @@
   "Sage Math": "sagemath",
   "scientific": "scientificlinux",
   "Ubuntu Releases": "ubuntu-releases",
+  "ubuntu-cd": "ubuntu-releases",
   "videolan": "videolan-ftp",
   "Xorg": "xorg",
   "Kali": "kali",
