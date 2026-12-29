@@ -1,0 +1,42 @@
+{
+  "abbrs": [
+    "NJTech"
+  ],
+  "blacklist": [
+    "anaconda",
+    "archlinuxarm",
+    "centos",
+    "centos-vault",
+    "dart-pub",
+    "deepin",
+    "deepin-cd",
+    "flutter",
+    "grafana",
+    "jenkins",
+    "openeuler",
+    "pypi",
+    "raspberry-pi-os-images",
+    "raspberrypi",
+    "raspbian",
+    "ubuntu-cdimage"
+  ],
+  "endpoints": [
+    {
+      "label": "njtech",
+      "public": false,
+      "resolve": "mirrors.njtech.edu.cn",
+      "filter": [
+        "V4",
+        "V6",
+        "SSL",
+        "NOSSL"
+      ],
+      "range": [
+        "202.119.240.0/20",
+        "202.195.16.0/20",
+        "210.28.192.0/20",
+        "2001:da8:1011::/48"
+      ]
+    }
+  ]
+}
